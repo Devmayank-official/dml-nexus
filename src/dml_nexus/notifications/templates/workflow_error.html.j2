@@ -1,0 +1,46 @@
+{#-
+    Workflow Error Notification Template
+    DML Nexus · Telegram Notify Skill v2.0
+    License: Apache 2.0
+
+    Variables:
+        workflow_name (str): Name of the failed workflow
+        status (str): "Failed"
+        duration (float|None): Workflow duration in seconds
+        steps_completed (int): Number of steps completed before failure
+        steps_total (int): Total number of steps
+        error (str): Error message/traceback
+        severity (str): Error severity (LOW, MEDIUM, HIGH, CRITICAL)
+        hostname (str): System hostname
+        os_type (str): Operating system name
+        timestamp (str): ISO 8601 timestamp with timezone
+        metadata (dict): Additional metadata key-value pairs
+        version (str): DML Nexus version
+ -#}
+{{ event_type }}
+
+📋 <b>Workflow:</b> <code>{{ workflow_name | e }}</code>
+🎯 <b>Status:</b> ❌ {{ status }}
+{% if duration %}
+⏱️ <b>Duration:</b> {{ "%.2f"|format(duration) }}s
+{% endif %}
+📊 <b>Steps:</b> {{ steps_completed }}/{{ steps_total }}
+{% if severity %}
+🔥 <b>Severity:</b> {{ severity }}
+{% endif %}
+🖥️ <b>Host:</b> {{ hostname | e }} ({{ os_type | e }})
+⏱️ <b>Time:</b> {{ timestamp }}
+{% if error %}
+
+❌ <b>Error:</b>
+<pre>{{ error | e }}</pre>
+{% endif %}
+{% if metadata %}
+
+📎 <b>Details:</b>
+{% for key, value in metadata.items() %}
+• <b>{{ key | e }}:</b> {{ value | e }}
+{% endfor %}
+{% endif %}
+
+<i>DML Labs · dml-nexus v{{ version }}</i>

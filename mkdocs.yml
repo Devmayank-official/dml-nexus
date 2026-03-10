@@ -1,0 +1,130 @@
+# DML Nexus Documentation Configuration
+# Professional enterprise-grade documentation setup
+
+site_name: DML Nexus
+site_description: Modular, offline-first, extensible CLI for task running and workflow automation
+site_author: DML Labs
+site_url: https://github.com/devmayank-official/dml-nexus
+
+repo_name: devmayank-official/dml-nexus
+repo_url: https://github.com/devmayank-official/dml-nexus
+
+# Theme
+theme:
+  name: material
+  palette:
+    # Light mode
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - search.highlight
+    - search.share
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+    logo: fontawesome/solid/terminal
+
+# Markdown extensions
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Anchor link to this section
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+
+# Plugins
+plugins:
+  - search:
+      separator: '[\s\-,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+  - mkdocstrings:
+      default_handler: python
+      handlers:
+        python:
+          paths: [src]
+          options:
+            heading_level: 2
+            show_root_heading: true
+            show_root_full_path: false
+            docstring_style: google
+            docstring_section_style: list
+            show_signature: true
+            show_signature_annotations: true
+            signature_crossrefs: true
+            merge_init_into_class: true
+            separate_signature: true
+            line_length: 88
+            show_source: true
+            show_bases: true
+            filters:
+              - "!^_"
+              - "!^__"
+              - "!^test"
+
+# Navigation - Clean and professional
+nav:
+  - Home:
+    - Overview: index.md
+    - Installation: installation.md
+    - Quick Start: guides/quickstart.md
+  - Documentation:
+    - Configuration: configuration.md
+    - Commands: commands/reference.md
+    - API Reference: api/REFERENCE.md
+  - Guides:
+    - Workflows: guides/workflows.md
+    - AI Integration: guides/ai-integration.md
+    - Telegram Setup: guides/telegram-setup.md
+    - Troubleshooting: guides/troubleshooting.md
+  - Project:
+    - Changelog: CHANGELOG.md
+    - Contributing: CONTRIBUTING.md
+    - Security: SECURITY.md
+    - Privacy: PRIVACY.md
+    - Code of Conduct: CODE_OF_CONDUCT.md
+    - License: LICENSE
+  - GitHub: https://github.com/devmayank-official/dml-nexus
+
+# Customization
+extra:
+  version:
+    provider: mike
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/devmayank-official/dml-nexus
+    - icon: fontawesome/brands/python
+      link: https://pypi.org/project/dml-nexus/
+
+# Copyright
+copyright: Copyright &copy; 2026 DML Labs

@@ -1,0 +1,33 @@
+services:
+  dml-nexus-dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: development
+    volumes:
+      - ../src:/app/src
+      - ../tests:/app/tests
+      - dml-nexus-data:/home/appuser/DML\ Labs/DML\ Nexus
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    profiles: [dev]
+
+  dml-nexus:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: production
+    volumes:
+      - dml-nexus-config:/home/appuser/DML\ Labs/DML\ Nexus/config
+      - dml-nexus-data:/home/appuser/DML\ Labs/DML\ Nexus/data
+      - dml-nexus-logs:/home/appuser/DML\ Labs/DML\ Nexus/logs
+    environment:
+      - DML_NEXUS_LOG_LEVEL=INFO
+      - DML_NEXUS_PROFILE=default
+    profiles: [prod]
+
+volumes:
+  dml-nexus-config:
+  dml-nexus-data:
+  dml-nexus-logs:

@@ -1,0 +1,37 @@
+{#-
+    Task Complete Notification Template
+    DML Nexus · Telegram Notify Skill v2.0
+    License: Apache 2.0
+
+    Variables:
+        task_name (str): Name of the completed task
+        status (str): "Success" or "Failed"
+        duration (float): Task duration in seconds
+        output (str|None): Task output text
+        hostname (str): System hostname
+        os_type (str): Operating system name
+        timestamp (str): ISO 8601 timestamp with timezone
+        metadata (dict): Additional metadata key-value pairs
+        version (str): DML Nexus version
+ -#}
+{{ event_type }}
+
+📋 <b>Task:</b> <code>{{ task_name | e }}</code>
+🎯 <b>Status:</b> ✅ {{ status }}
+⏱️ <b>Duration:</b> {{ "%.2f"|format(duration) }}s
+🖥️ <b>Host:</b> {{ hostname | e }} ({{ os_type | e }})
+⏱️ <b>Time:</b> {{ timestamp }}
+{% if output %}
+
+📤 <b>Output:</b>
+<pre>{{ output | e }}</pre>
+{% endif %}
+{% if metadata %}
+
+📎 <b>Details:</b>
+{% for key, value in metadata.items() %}
+• <b>{{ key | e }}:</b> {{ value | e }}
+{% endfor %}
+{% endif %}
+
+<i>DML Labs · dml-nexus v{{ version }}</i>
