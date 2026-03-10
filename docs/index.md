@@ -28,7 +28,6 @@ dml-nexus task run build
 
 - **[Installation](installation.md)** - Install DML Nexus
 - **[Quick Start](guides/quickstart.md)** - 5-minute tutorial
-- **[Configuration](configuration.md)** - Configure DML Nexus
 
 ### Reference Documentation
 
@@ -37,9 +36,6 @@ dml-nexus task run build
 
 ### Guides
 
-- **[Workflows](guides/workflows.md)** - Create and run workflows
-- **[AI Integration](guides/ai-integration.md)** - Set up AI providers
-- **[Telegram Setup](guides/telegram-setup.md)** - Configure notifications
 - **[Troubleshooting](guides/troubleshooting.md)** - Common issues and solutions
 
 ### Project

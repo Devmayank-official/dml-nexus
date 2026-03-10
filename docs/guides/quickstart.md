@@ -170,10 +170,9 @@ You've successfully:
 
 ### Learn More
 
-- **[Commands Reference](commands/reference.md)** - All 95 commands
-- **[API Reference](api/REFERENCE.md)** - Complete API documentation
-- **[Workflows Guide](guides/workflows.md)** - Advanced workflows
-- **[AI Integration](guides/ai-integration.md)** - Set up AI providers
+- **[Commands Reference](../commands/reference.md)** - All 95 commands
+- **[API Reference](../api/REFERENCE.md)** - Complete API documentation
+- **[Troubleshooting](troubleshooting.md)** - Common issues
 
 ### Common Next Steps
 
@@ -268,8 +267,8 @@ dml-nexus <command> --help
 
 ## 🆘 Need Help?
 
-- **[Troubleshooting](guides/troubleshooting.md)** - Common issues
-- **[Configuration](configuration.md)** - Configure DML Nexus
+- **[Troubleshooting](troubleshooting.md)** - Common issues
+- **[Commands Reference](../commands/reference.md)** - All 95 commands
 - **[GitHub Issues](https://github.com/devmayank-official/dml-nexus/issues)** - Report bugs
 - **[Discussions](https://github.com/devmayank-official/dml-nexus/discussions)** - Ask questions
 

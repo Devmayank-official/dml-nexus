@@ -236,8 +236,8 @@ rm -rf ~/DML\ Labs/DML\ Nexus
 ## 🎯 Next Steps
 
 1. **[Quick Start](guides/quickstart.md)** - Get started in 5 minutes
-2. **[Configuration](configuration.md)** - Configure DML Nexus
-3. **[Commands](commands/reference.md)** - Explore all commands
+2. **[Commands](commands/reference.md)** - Explore all commands
+3. **[Troubleshooting](guides/troubleshooting.md)** - Common issues
 
 ---
 

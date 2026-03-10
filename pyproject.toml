@@ -79,7 +79,7 @@ security = [
 dml-nexus = "dml_nexus.cli.app:main"
 dmln = "dml_nexus.cli.app:main"
 
-[project.entry-points."dml-nexus.plugins"]
+[project.entry-points."dml_nexus.plugins"]
 builtin = "dml_nexus.plugins.builtin"
 
 [project.urls]
