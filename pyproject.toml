@@ -61,7 +61,7 @@ dev = [
     "nox>=2024.3",
     "vcrpy>=6.0",
     "pytest-snapshot>=0.9",
-    "click-man>=0.4",
+    "click-man>=0.5.1",
     "pytest-mock>=3.12",
     "freezegun>=1.4",
 ]
