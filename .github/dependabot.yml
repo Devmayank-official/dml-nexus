@@ -1,0 +1,4 @@
+# Dependabot configuration - DISABLED
+# To re-enable, set updates to active configurations
+version: 2
+updates: []

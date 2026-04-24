@@ -1,0 +1,39 @@
+# Code Owners for DML Nexus
+# https://help.github.com/articles/about-codeowners/
+
+# Default owners for the entire repository
+* @devmayank-official
+
+# Core CLI commands
+src/dml_nexus/cli/commands/ @devmayank-official
+
+# TUI components
+src/dml_nexus/tui/ @devmayank-official
+
+# Database and storage
+src/dml_nexus/storage/ @devmayank-official
+
+# Services and business logic
+src/dml_nexus/services/ @devmayank-official
+
+# Models and schemas
+src/dml_nexus/models/ @devmayank-official
+
+# Configuration
+src/dml_nexus/config/ @devmayank-official
+
+# Tests
+tests/ @devmayank-official
+
+# CI/CD and GitHub
+.github/workflows/ @devmayank-official
+.dockerignore @devmayank-official
+Dockerfile @devmayank-official
+
+# Documentation
+docs/ @devmayank-official
+*.md @devmayank-official
+
+# Security-sensitive files
+src/dml_nexus/security/ @devmayank-official
+src/dml_nexus/observability/audit.py @devmayank-official
